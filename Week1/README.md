@@ -13,3 +13,7 @@ I was surprised by how well Transformer models can understand text patterns and 
 ### One question I still have
 
 How do large language models retain useful knowledge across billions of parameters without memorizing everything they see?
+
+
+
+
